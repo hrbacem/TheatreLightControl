@@ -1,0 +1,31 @@
+C:\Users\klist\Desktop\projekt 0825\lights\CODE\ObjectsForLights\ObjectsForLights\bin\Debug\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\projekt 0825\lights\CODE\ObjectsForLights\ObjectsForLights\bin\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\projekt 0825\lights\CODE\ObjectsForLights\ObjectsForLights\bin\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\projekt 0825\lights\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\Lights.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\projekt 0825\lights\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\Lights.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\projekt 0825\lights\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\projekt 0825\lights\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\BAKALARKA\lights\CODE\ObjectsForLights\ObjectsForLights\bin\Debug\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\BAKALARKA\lights\CODE\ObjectsForLights\ObjectsForLights\bin\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\BAKALARKA\lights\CODE\ObjectsForLights\ObjectsForLights\bin\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\BAKALARKA\lights\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\Lights.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\BAKALARKA\lights\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\Lights.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\BAKALARKA\lights\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\BAKALARKA\lights\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\bin\Debug\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\bin\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\bin\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\Lights.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\Lights.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\bin\Debug\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\bin\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\bin\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\Lights.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\Lights.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\bin\Debug\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\bin\Debug\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\obj\Debug\Lights.csproj.CopyComplete

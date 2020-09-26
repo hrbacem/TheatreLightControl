@@ -1,0 +1,10 @@
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\bin\Release\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\bin\Release\ObjectsForLights.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\bin\Release\ObjectsForLights.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\bin\Release\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\bin\Release\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\obj\Release\Lights.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\obj\Release\Lights.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\obj\Release\Lights.csproj.CopyComplete
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\obj\Release\ObjectsForLights.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\ObjectsForLights\obj\Release\ObjectsForLights.pdb

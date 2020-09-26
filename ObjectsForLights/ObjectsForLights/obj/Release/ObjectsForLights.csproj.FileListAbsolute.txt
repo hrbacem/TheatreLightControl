@@ -1,0 +1,20 @@
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\bin\Release\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\bin\Release\ObjectsForLights.dll
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\bin\Release\ObjectsForLights.pdb
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\bin\Release\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\bin\Release\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\obj\Release\ObjectsForLights.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\obj\Release\ObjectsForLights.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\obj\Release\ObjectsForLights.csproj.CopyComplete
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\obj\Release\ObjectsForLights.dll
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\obj\Release\ObjectsForLights.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\ObjectsForLights\bin\Release\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\ObjectsForLights\bin\Release\ObjectsForLights.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\ObjectsForLights\bin\Release\ObjectsForLights.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\ObjectsForLights\bin\Release\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\ObjectsForLights\bin\Release\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\ObjectsForLights\obj\Release\ObjectsForLights.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\ObjectsForLights\obj\Release\ObjectsForLights.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\ObjectsForLights\obj\Release\ObjectsForLights.csproj.CopyComplete
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\ObjectsForLights\obj\Release\ObjectsForLights.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\ObjectsForLights\obj\Release\ObjectsForLights.pdb

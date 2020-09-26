@@ -1,0 +1,98 @@
+C:\Users\klist\source\repos\GuiComponents\GuiComponents\obj\Debug\GuiComponents.csprojAssemblyReference.cache
+C:\Users\klist\source\repos\GuiComponents\GuiComponents\obj\Debug\GuiComponents.csproj.CoreCompileInputs.cache
+C:\Users\klist\source\repos\GuiComponents\GuiComponents\bin\Debug\GuiComponents.dll
+C:\Users\klist\source\repos\GuiComponents\GuiComponents\bin\Debug\GuiComponents.pdb
+C:\Users\klist\source\repos\GuiComponents\GuiComponents\bin\Debug\ObjectsForLights.dll
+C:\Users\klist\source\repos\GuiComponents\GuiComponents\bin\Debug\WeifenLuo.WinFormsUI.Docking.dll
+C:\Users\klist\source\repos\GuiComponents\GuiComponents\bin\Debug\WeifenLuo.WinFormsUI.Docking.ThemeVS2015.dll
+C:\Users\klist\source\repos\GuiComponents\GuiComponents\bin\Debug\ObjectsForLights.pdb
+C:\Users\klist\source\repos\GuiComponents\GuiComponents\bin\Debug\ObjectsForLights.dll.config
+C:\Users\klist\source\repos\GuiComponents\GuiComponents\obj\Debug\GuiComponents.Messenger.resources
+C:\Users\klist\source\repos\GuiComponents\GuiComponents\obj\Debug\GuiComponents.csproj.GenerateResource.cache
+C:\Users\klist\source\repos\GuiComponents\GuiComponents\obj\Debug\GuiComponents.csproj.CopyComplete
+C:\Users\klist\source\repos\GuiComponents\GuiComponents\obj\Debug\GuiComponents.dll
+C:\Users\klist\source\repos\GuiComponents\GuiComponents\obj\Debug\GuiComponents.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\bin\Debug\GuiComponents.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\bin\Debug\GuiComponents.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\bin\Debug\WeifenLuo.WinFormsUI.Docking.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\bin\Debug\WeifenLuo.WinFormsUI.Docking.ThemeVS2015.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\bin\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\bin\Debug\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\obj\Debug\GuiComponents.Data.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\obj\Debug\GuiComponents.Line.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\obj\Debug\GuiComponents.Messenger.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csproj.GenerateResource.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csproj.CopyComplete
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\obj\Debug\GuiComponents.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\obj\Debug\GuiComponents.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\bin\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\bin\Debug\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\bin\Debug\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\obj\Debug\GUIServer.StringSetterForm.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\obj\Debug\GuiComponents.AddNewEquipment.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GuiComponents\obj\Debug\GuiComponents.CreateContext.resources
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\bin\Debug\GuiComponents.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\bin\Debug\GuiComponents.pdb
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\bin\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\bin\Debug\WeifenLuo.WinFormsUI.Docking.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\bin\Debug\WeifenLuo.WinFormsUI.Docking.ThemeVS2015.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\bin\Debug\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\bin\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\bin\Debug\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\bin\Debug\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\obj\Debug\GuiComponents.AddNewEquipment.resources
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\obj\Debug\GuiComponents.CreateContext.resources
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\obj\Debug\GuiComponents.Data.resources
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\obj\Debug\GuiComponents.Line.resources
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\obj\Debug\GuiComponents.Messenger.resources
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\obj\Debug\GUIServer.StringSetterForm.resources
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csproj.GenerateResource.cache
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csproj.CopyComplete
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\obj\Debug\GuiComponents.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GuiComponents\obj\Debug\GuiComponents.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\GuiComponents.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\GuiComponents.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\WeifenLuo.WinFormsUI.Docking.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\WeifenLuo.WinFormsUI.Docking.ThemeVS2015.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.AddNewEquipment.resources
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.CreateContext.resources
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.Data.resources
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.Line.resources
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.Messenger.resources
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GUIServer.StringSetterForm.resources
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csproj.GenerateResource.cache
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csproj.CopyComplete
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.pdb
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\GuiComponents.dll
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\GuiComponents.pdb
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\WeifenLuo.WinFormsUI.Docking.dll
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\WeifenLuo.WinFormsUI.Docking.ThemeVS2015.dll
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\bin\Debug\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.AddNewEquipment.resources
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.CreateContext.resources
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.Data.resources
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.Line.resources
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.Messenger.resources
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GUIServer.StringSetterForm.resources
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csproj.GenerateResource.cache
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.csproj.CopyComplete
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.dll
+C:\Users\klist\Desktop\PRIVATE-C#\bc\Lights - 1.01\GUIApplications\GuiComponents\obj\Debug\GuiComponents.pdb

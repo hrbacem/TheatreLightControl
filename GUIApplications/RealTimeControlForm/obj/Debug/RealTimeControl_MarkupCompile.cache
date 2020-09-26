@@ -1,0 +1,20 @@
+﻿RealTimeControl
+
+
+library
+C#
+.cs
+C:\Users\klist\Desktop\Nová složka\theater-lighting-system-control\GUIApplications\RealTimeControlForm\obj\Debug\
+RealTimeControlForm
+none
+false
+DEBUG;TRACE
+
+152107450480
+
+24-445817839
+28-109762875
+ColorControl.xaml;ColorPickerWpf.xaml;ControlDockPanel.xaml;EquipmentControlAxis.xaml;EquipmentControlColor.xaml;EquipmentControlSlider.xaml;GroupBrowser.xaml;HeaderControl.xaml;MainLightControl.xaml;Model.xaml;GroupCreator.xaml;PositionControl.xaml;StateSetter.xaml;WideSlider.xaml;WpfJoystick.xaml;
+
+False
+

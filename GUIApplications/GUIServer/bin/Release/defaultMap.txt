@@ -1,0 +1,15 @@
+{"dataList":
+[
+{"Key":{"Length":10,"Parts":"wKgBbAAAAAAAAA=="},"Value":"Lights.AsciiRGB"},
+{"Key":{"Length":10,"Parts":"wKgKywAAAAAAAA=="},"Value":"Lights.AsciiRGB"},
+{"Key":{"Length":10,"Parts":"wKgBawAAAAAAAA=="},"Value":"Lights.AsciiRGB"},
+{"Key":{"Length":10,"Parts":"wKgBaQAAAAAAAA=="},"Value":"Lights.AsciiSpyder"},
+{"Key":{"Length":10,"Parts":"wKgBagAAAAAAAA=="},"Value":"Lights.AsciiSpyder"},
+{"Key":{"Length":10,"Parts":"wKgBUQAAAAAAAA=="},"Value":"Lights.AsciiDIMM"},
+{"Key":{"Length":10,"Parts":"wKgBZgAAAAAAAA=="},"Value":"Lights.AsciiRGB"},
+{"Key":{"Length":10,"Parts":"wKgBaAAAAAAAAA=="},"Value":"Lights.AsciiRGB"},
+{"Key":{"Length":10,"Parts":"wKgBZQAAAAAAAA=="},"Value":"Lights.AsciiRGB"},
+{"Key":{"Length":10,"Parts":"wKgBDAAAAAAAAA=="},"Value":"Lights.AsciiRGB"},
+{"Key":{"Length":10,"Parts":"wKgBCgAAAAAAAA=="},"Value":"Lights.AsciiRGB"}
+]
+}

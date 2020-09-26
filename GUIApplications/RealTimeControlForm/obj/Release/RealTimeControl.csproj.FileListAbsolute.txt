@@ -1,0 +1,219 @@
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\RealTimeControl.dll.config
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\RealTimeControl.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\RealTimeControl.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\ColorPickerWPF.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\ObjectsForLights.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\WeifenLuo.WinFormsUI.Docking.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\WeifenLuo.WinFormsUI.Docking.ThemeVS2015.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\WriteableBitmapEx.Wpf.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\Xceed.Wpf.AvalonDock.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\Xceed.Wpf.Toolkit.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\ObjectsForLights.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\WriteableBitmapEx.Wpf.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\WriteableBitmapEx.Wpf.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\bin\Release\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\ColorControl.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\ColorPickerWpf.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlAxis.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlColor.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlSlider.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\HeaderControl.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\MainLightControl.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\Model.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\PositionControl.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\WideSlider.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\WpfJoystick.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\GeneratedInternalTypeHelper.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl_MarkupCompile.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl_MarkupCompile.lref
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\ColorControl.baml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\ColorPickerWpf.baml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlAxis.baml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlColor.baml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlSlider.baml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\HeaderControl.baml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\MainLightControl.baml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\Model.baml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\PositionControl.baml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\WideSlider.baml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\WpfJoystick.baml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.g.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.ModelForm.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControlForm.Properties.Resources.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.RealTimeSetting.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.csproj.GenerateResource.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.csproj.CopyComplete
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\StateSetter.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\StateSetter.baml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\GroupCreator.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\ControlDockPanel.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\ControlDockPanel.baml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\GroupCreator.baml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\GroupBrowser.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\RealTimeControlForm\obj\Release\GroupBrowser.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\RealTimeControl.dll.config
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\RealTimeControl.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\RealTimeControl.pdb
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\ColorPickerWPF.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\ObjectsForLights.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\WeifenLuo.WinFormsUI.Docking.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\WeifenLuo.WinFormsUI.Docking.ThemeVS2015.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\WriteableBitmapEx.Wpf.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\Xceed.Wpf.AvalonDock.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\Xceed.Wpf.Toolkit.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\ObjectsForLights.pdb
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\WriteableBitmapEx.Wpf.pdb
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\WriteableBitmapEx.Wpf.xml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\bin\Release\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\ColorControl.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\ColorPickerWpf.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\ControlDockPanel.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlAxis.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlColor.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlSlider.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\GroupBrowser.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\HeaderControl.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\MainLightControl.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\Model.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\GroupCreator.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\PositionControl.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\StateSetter.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\WideSlider.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\WpfJoystick.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\GeneratedInternalTypeHelper.g.cs
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl_MarkupCompile.cache
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl_MarkupCompile.lref
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\ColorControl.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\ColorPickerWpf.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\ControlDockPanel.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlAxis.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlColor.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlSlider.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\GroupBrowser.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\HeaderControl.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\MainLightControl.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\Model.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\GroupCreator.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\PositionControl.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\StateSetter.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\WideSlider.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\WpfJoystick.baml
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.g.resources
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.ModelForm.resources
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControlForm.Properties.Resources.resources
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.RealTimeSetting.resources
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.csproj.GenerateResource.cache
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.csproj.CopyComplete
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\RealTimeControl.dll.config
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\RealTimeControl.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\RealTimeControl.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\ColorPickerWPF.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\ObjectsForLights.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\WeifenLuo.WinFormsUI.Docking.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\WeifenLuo.WinFormsUI.Docking.ThemeVS2015.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\WriteableBitmapEx.Wpf.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\Xceed.Wpf.AvalonDock.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\Xceed.Wpf.Toolkit.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\ObjectsForLights.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\WriteableBitmapEx.Wpf.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\WriteableBitmapEx.Wpf.xml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\bin\Release\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\ColorControl.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\ColorPickerWpf.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\ControlDockPanel.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlAxis.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlColor.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlSlider.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\GroupBrowser.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\HeaderControl.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\MainLightControl.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\Model.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\GroupCreator.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\PositionControl.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\StateSetter.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\WideSlider.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\WpfJoystick.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\GeneratedInternalTypeHelper.g.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl_MarkupCompile.cache
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl_MarkupCompile.lref
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\ColorControl.baml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\ColorPickerWpf.baml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\ControlDockPanel.baml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlAxis.baml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlColor.baml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\EquipmentControlSlider.baml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\GroupBrowser.baml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\HeaderControl.baml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\MainLightControl.baml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\Model.baml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\GroupCreator.baml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\PositionControl.baml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\StateSetter.baml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\WideSlider.baml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\WpfJoystick.baml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.g.resources
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.ModelForm.resources
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControlForm.Properties.Resources.resources
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.RealTimeSetting.resources
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.csproj.GenerateResource.cache
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.csproj.CopyComplete
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\RealTimeControlForm\obj\Release\RealTimeControl.pdb

@@ -1,0 +1,76 @@
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\NUnit3.TestAdapter.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\NUnit3.TestAdapter.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\nunit.engine.netstandard.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\Mono.Cecil.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.deps.json
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.runtimeconfig.json
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.runtimeconfig.dev.json
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\ObjectsForLights.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\ObjectsForLights.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.AssemblyInfoInputs.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.AssemblyInfo.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.csproj.CopyComplete
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.pdb
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\NUnit3.TestAdapter.dll
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\NUnit3.TestAdapter.pdb
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\nunit.engine.netstandard.dll
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\Mono.Cecil.dll
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.deps.json
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.runtimeconfig.json
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.runtimeconfig.dev.json
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.dll
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.pdb
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\ObjectsForLights.dll
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\ObjectsForLights.pdb
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.AssemblyInfoInputs.cache
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.AssemblyInfo.cs
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.csproj.CopyComplete
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.dll
+C:\Users\klist\Desktop\old\git\BAKALARKA\Vlakno\CODE\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.pdb
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\NUnit3.TestAdapter.dll
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\NUnit3.TestAdapter.pdb
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\nunit.engine.netstandard.dll
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\Mono.Cecil.dll
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.deps.json
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.runtimeconfig.json
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.runtimeconfig.dev.json
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.dll
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.pdb
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\ObjectsForLights.dll
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\ObjectsForLights.pdb
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.AssemblyInfoInputs.cache
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.AssemblyInfo.cs
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.csproj.CopyComplete
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.dll
+C:\Users\klist\Desktop\Lights\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\NUnit3.TestAdapter.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\NUnit3.TestAdapter.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\nunit.engine.netstandard.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\Mono.Cecil.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.deps.json
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.runtimeconfig.json
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.runtimeconfig.dev.json
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\LightsComponentsTests.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\ObjectsForLights.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\ObjectsForLights.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\bin\Release\netcoreapp2.1\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.AssemblyInfoInputs.cache
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.AssemblyInfo.cs
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.csproj.CopyComplete
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\ObjectsForLights\LightsComponentsTests\obj\Release\netcoreapp2.1\LightsComponentsTests.pdb

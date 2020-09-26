@@ -1,0 +1,10 @@
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\bin\Debug\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\bin\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\bin\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\bin\Debug\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\bin\Debug\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\obj\Debug\ObjectsForLights.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\obj\Debug\ObjectsForLights.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\obj\Debug\ObjectsForLights.csproj.CopyComplete
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\obj\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\Lights\ObjectsForLights\ObjectsForLights\obj\Debug\ObjectsForLights.pdb

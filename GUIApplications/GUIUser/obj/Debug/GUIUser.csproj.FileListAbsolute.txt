@@ -1,0 +1,173 @@
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\GUIUser.exe.config
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\GUIUser.exe
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\GUIUser.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\obj\Debug\GUIUser.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\obj\Debug\GUIUser.Properties.Resources.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\obj\Debug\GUIUser.csproj.GenerateResource.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\obj\Debug\GUIUser.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\obj\Debug\GUIUser.exe
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\obj\Debug\GUIUser.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\obj\Debug\GUIUser.UserHome.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\GuiComponents.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\PresentationFramework.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\WeifenLuo.WinFormsUI.Docking.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\WeifenLuo.WinFormsUI.Docking.ThemeVS2015.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Xceed.Wpf.AvalonDock.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Xceed.Wpf.Toolkit.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\GuiComponents.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\obj\Debug\GUIUser.csproj.CopyComplete
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\GUIServer.exe
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\GUIServer.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\GUIServer.exe.config
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\obj\Debug\GUIUser.LoginForm.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\obj\Debug\ScenePlayerControl.g.cs
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\obj\Debug\GUIUser_MarkupCompile.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\obj\Debug\GUIUser_MarkupCompile.lref
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\obj\Debug\ScenePlayerControl.baml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\obj\Debug\GUIUser.g.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\obj\Debug\GUIUser.ScriptPlayer.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\ColorPickerWPF.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\WriteableBitmapEx.Wpf.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\WriteableBitmapEx.Wpf.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\WriteableBitmapEx.Wpf.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Barcode.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Chart.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Diagram.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Grid.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Host.WinBase.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Host.WinForm.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Host.Wpf.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Presentation.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Schedule.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Text.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.WinFormControls.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.WpfControls.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Barcode.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Chart.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Diagram.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Grid.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Host.WinBase.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Host.WinForm.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Host.Wpf.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Presentation.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Schedule.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.Text.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.WinFormControls.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIServer\GUIUser\bin\Debug\Nevron.Nov.WpfControls.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\obj\Debug\GUIUser.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\ColorPickerWPF.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\PresentationFramework.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\WeifenLuo.WinFormsUI.Docking.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\WeifenLuo.WinFormsUI.Docking.ThemeVS2015.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\WriteableBitmapEx.Wpf.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\Xceed.Wpf.Toolkit.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\GuiComponents.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\WriteableBitmapEx.Wpf.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\WriteableBitmapEx.Wpf.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\obj\Debug\GUIUser.LoginForm.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\obj\Debug\GUIUser.UserHome.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\obj\Debug\GUIUser.Properties.Resources.resources
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\obj\Debug\GUIUser.csproj.GenerateResource.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\obj\Debug\GUIUser.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\obj\Debug\GUIUser.csproj.CopyComplete
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\RealTimeControl.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\RealTimeControl.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\RealTimeControl.dll.config
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\GuiComponents.dll
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\User.exe.config
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\User.exe
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\bin\Debug\User.pdb
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\obj\Debug\User.exe
+C:\Users\klist\Desktop\git\BAKALARKA\Vlakno\CODE\GUIApplications\GUIUser\obj\Debug\User.pdb
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\User.exe.config
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\User.exe
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\User.pdb
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\GuiComponents.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\PresentationFramework.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\RealTimeControl.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\WeifenLuo.WinFormsUI.Docking.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\WeifenLuo.WinFormsUI.Docking.ThemeVS2015.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\Xceed.Wpf.Toolkit.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\ColorPickerWPF.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\WriteableBitmapEx.Wpf.dll
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\GuiComponents.pdb
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\RealTimeControl.pdb
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\RealTimeControl.dll.config
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\WriteableBitmapEx.Wpf.pdb
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\bin\Debug\WriteableBitmapEx.Wpf.xml
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\obj\Debug\GUIUser.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\obj\Debug\GUIUser.LoginForm.resources
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\obj\Debug\GUIUser.UserHome.resources
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\obj\Debug\GUIUser.Properties.Resources.resources
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\obj\Debug\GUIUser.csproj.GenerateResource.cache
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\obj\Debug\GUIUser.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\obj\Debug\GUIUser.csproj.CopyComplete
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\obj\Debug\User.exe
+C:\Users\klist\Desktop\Lights\GUIApplications\GUIUser\obj\Debug\User.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\User.exe.config
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\User.exe
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\User.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\GuiComponents.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\ObjectsForLights.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\PresentationFramework.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\RealTimeControl.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\WeifenLuo.WinFormsUI.Docking.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\WeifenLuo.WinFormsUI.Docking.ThemeVS2015.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\Xceed.Wpf.Toolkit.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\ColorPickerWPF.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\Newtonsoft.Json.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\WriteableBitmapEx.Wpf.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\GuiComponents.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\RealTimeControl.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\RealTimeControl.dll.config
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\ObjectsForLights.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\ObjectsForLights.dll.config
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\Newtonsoft.Json.xml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\WriteableBitmapEx.Wpf.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\WriteableBitmapEx.Wpf.xml
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\obj\Debug\GUIUser.csprojAssemblyReference.cache
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\obj\Debug\GUIUser.Properties.Resources.resources
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\obj\Debug\GUIUser.csproj.GenerateResource.cache
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\obj\Debug\GUIUser.csproj.CoreCompileInputs.cache
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\obj\Debug\GUIUser.csproj.CopyComplete
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\obj\Debug\User.exe
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\obj\Debug\User.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\SceneManagment.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\ScottPlot.WPF.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\ScottPlot.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\System.ValueTuple.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\netstandard.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\System.Drawing.Common.dll
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\bin\Debug\SceneManagment.pdb
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\obj\Debug\User.exe.config
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\obj\Debug\SceneManagment.LoginForm.resources
+C:\Users\klist\Desktop\Prezentace\Lights - 1.01\GUIApplications\GUIUser\obj\Debug\SceneManagment.UserHome.resources
