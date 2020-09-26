@@ -1,0 +1,22 @@
+﻿<UserControl x:Class="SceneManagment.ScriptPlayerList"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:SceneManagment"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="400"
+             Name="StackControl"
+             Background="Red"
+             >
+    <Grid >
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Name="ScrollBar" >
+            <StackPanel Background="Aqua"  ScrollViewer.VerticalScrollBarVisibility="Auto" ScrollViewer.HorizontalScrollBarVisibility="Auto" Name="ListOfScenes"   Width="{Binding ActualWidth, ElementName=ScrollBar}"  HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+            
+            </StackPanel>
+            
+
+        </ScrollViewer>
+        
+    </Grid>
+</UserControl>

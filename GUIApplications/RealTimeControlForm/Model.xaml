@@ -1,0 +1,201 @@
+﻿<UserControl x:Class="RealTimeControl.Model"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:RealTimeControl"
+             mc:Ignorable="d" 
+             d:DesignHeight="200" d:DesignWidth="200"
+             
+             >
+    <Grid Background="White">
+
+        <Viewbox Margin="10,10,10,10" >
+            <Canvas Width="205" Height="205">
+
+
+
+                <Viewport3D ClipToBounds="True" Width="205" Height="205" Canvas.Left="0" Canvas.Top="10" RenderTransformOrigin="0.5,0.5">
+
+
+
+                    <Viewport3D.Camera>
+                        <PerspectiveCamera Position="0,4,0.5" LookDirection="0,-4,0.5" FieldOfView="90"  />
+                    </Viewport3D.Camera>
+
+                    <Viewport3D.Children>
+
+
+                        <ModelVisual3D>
+                            <ModelVisual3D.Content>
+                                <Model3DGroup>
+
+                                    
+                                    <DirectionalLight Color="#FFFFFF" Direction="-0.2,-0.5,-0.7" />
+
+                                </Model3DGroup>
+                               
+                            </ModelVisual3D.Content>
+                        </ModelVisual3D>
+
+                        <ModelVisual3D>
+                            <ModelVisual3D.Content>
+                                <DirectionalLight  Color="#FFFFFF" Direction="0,0,5" />
+                            </ModelVisual3D.Content>
+                        </ModelVisual3D>
+
+                        <ModelVisual3D>
+                            <ModelVisual3D.Content>
+                                <Model3DGroup >
+                                    <GeometryModel3D >
+                                        <GeometryModel3D.Geometry>
+                                            <MeshGeometry3D
+                     TriangleIndices="0,1,2 3,4,5 6,7,8 9,10,11"
+                    
+                     Positions= "0,0,1  1,1,-1  -1,1,-1   0,0,1 -1,1,-1 -1,-1,-1 0,0,1  -1,-1,-1 1,-1,-1 0,0,1 1,-1,-1 1,1,-1 " />
+                                        </GeometryModel3D.Geometry>
+
+                                        <GeometryModel3D.Material>
+                                            <MaterialGroup>
+                                                <DiffuseMaterial>
+                                                    <DiffuseMaterial.Brush>
+                                                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                                            <LinearGradientBrush.GradientStops>
+                                                                <GradientStop Color="Gray"  />
+                                                            </LinearGradientBrush.GradientStops>
+                                                        </LinearGradientBrush>
+                                                    </DiffuseMaterial.Brush>
+                                                </DiffuseMaterial>
+                                            </MaterialGroup>
+                                        </GeometryModel3D.Material>
+
+
+                                        <GeometryModel3D.BackMaterial>
+                                            <MaterialGroup>
+                                                <DiffuseMaterial>
+                                                    <DiffuseMaterial.Brush>
+                                                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                                            <LinearGradientBrush.GradientStops>
+                                                                <GradientStop Color="Yellow" x:Name="Color" />
+                                                            </LinearGradientBrush.GradientStops>
+                                                        </LinearGradientBrush>
+                                                    </DiffuseMaterial.Brush>
+                                                </DiffuseMaterial>
+                                            </MaterialGroup>
+                                        </GeometryModel3D.BackMaterial>
+
+                                        <GeometryModel3D.Transform>
+                                            <RotateTransform3D>
+                                                <RotateTransform3D.Rotation>
+                                                    <AxisAngleRotation3D Axis="0,1,0" Angle="0" x:Name="headAxis"/>
+                                                </RotateTransform3D.Rotation>
+                                            </RotateTransform3D>
+                                        </GeometryModel3D.Transform>
+
+                                    </GeometryModel3D>
+
+
+
+                                  
+
+                                    <GeometryModel3D x:Name="holder">
+
+
+                                        <GeometryModel3D.Geometry>
+                                            <MeshGeometry3D
+                     TriangleIndices="0,1,2 3,4,5 6,7,8 9,10,11"
+                      
+                     Positions= "0,0.5,0 0.15,0.5,2  -0.15,0.5,2   0.15,-0.5,2  0.15,0.5,2 -0.15,0.5,2   0.15,-0.5,2 -0.15,-0.5,2   -0.15,0.5,2  0,-0.5,0 0.15,-0.5,2  -0.15,-0.5,2 " />
+                                        </GeometryModel3D.Geometry>
+                                        <GeometryModel3D.Material>
+                                            <MaterialGroup>
+                                                <DiffuseMaterial>
+                                                    <DiffuseMaterial.Brush>
+                                                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                                            <LinearGradientBrush.GradientStops>
+                                                                <GradientStop Color="Black"  />
+                                                            </LinearGradientBrush.GradientStops>
+                                                        </LinearGradientBrush>
+                                                    </DiffuseMaterial.Brush>
+                                                </DiffuseMaterial>
+                                            </MaterialGroup>
+                                        </GeometryModel3D.Material>
+
+
+                                        <GeometryModel3D.BackMaterial>
+                                            <MaterialGroup>
+                                                <DiffuseMaterial>
+                                                    <DiffuseMaterial.Brush>
+                                                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                                            <LinearGradientBrush.GradientStops>
+                                                                <GradientStop Color="Black" />
+                                                            </LinearGradientBrush.GradientStops>
+                                                        </LinearGradientBrush>
+                                                    </DiffuseMaterial.Brush>
+                                                </DiffuseMaterial>
+                                            </MaterialGroup>
+                                        </GeometryModel3D.BackMaterial>
+
+                                        <GeometryModel3D.Transform>
+                                            <RotateTransform3D>
+                                                <RotateTransform3D.Rotation>
+                                                    <AxisAngleRotation3D Axis="0,0,1" Angle="0" x:Name="lightAxis" />
+                                                </RotateTransform3D.Rotation>
+                                            </RotateTransform3D>
+                                        </GeometryModel3D.Transform>
+                                    </GeometryModel3D>
+
+
+
+
+
+
+                                    <!-- Pohyb po ose Y -->
+                                    <Model3DGroup.Transform>
+                                        <RotateTransform3D>
+                                            <RotateTransform3D.Rotation>
+                                                <AxisAngleRotation3D Axis="0,0,1" Angle="0" x:Name="holderLight"/>
+                                            </RotateTransform3D.Rotation>
+                                        </RotateTransform3D>
+                                    </Model3DGroup.Transform>
+
+                                </Model3DGroup>
+                            </ModelVisual3D.Content>
+                            <ModelVisual3D.Transform>
+                                <Transform3DGroup>
+                                    <RotateTransform3D>
+                                        <RotateTransform3D.Rotation>
+                                            <AxisAngleRotation3D Axis="0,0,1" Angle="0" x:Name="objectZ"/>
+                                        </RotateTransform3D.Rotation>
+                                    </RotateTransform3D>
+                                    <RotateTransform3D>
+                                        <RotateTransform3D.Rotation>
+                                            <AxisAngleRotation3D Axis="0,1,0" Angle="0" x:Name="objectY"/>
+                                        </RotateTransform3D.Rotation>
+                                    </RotateTransform3D>
+                                </Transform3DGroup>
+                            </ModelVisual3D.Transform>
+
+                        </ModelVisual3D>
+                    </Viewport3D.Children>
+
+                </Viewport3D>
+            </Canvas>
+        </Viewbox>
+        <Button Name="ModelTouch" Background="Transparent"  VerticalAlignment="Stretch"  VerticalContentAlignment="Stretch"  HorizontalContentAlignment="Stretch" HorizontalAlignment="Stretch">
+
+            <TextBlock/>
+            <Button.Style>
+                
+                <Style TargetType="{x:Type Button}">
+                    <Style.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="Background" Value="Transparent"/>
+                        </Trigger>
+                    </Style.Triggers>
+                </Style>
+            </Button.Style>
+        </Button>
+
+    </Grid>
+</UserControl>

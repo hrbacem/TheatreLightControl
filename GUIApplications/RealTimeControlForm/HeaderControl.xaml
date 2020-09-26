@@ -1,0 +1,28 @@
+﻿<UserControl x:Class="RealTimeControl.HeaderControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:RealTimeControl"
+             mc:Ignorable="d" 
+             d:DesignHeight="75" d:DesignWidth="400
+             ">
+
+
+    <Grid Name="Container">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="73*"/>
+            <RowDefinition Height="2*"/>
+        </Grid.RowDefinitions>
+        <Label Name="NickName"  FontSize="25"  Content="NameOfEquipment" HorizontalAlignment="Left" VerticalAlignment="Top"  Foreground="Red" />
+        <Label Name="IpName"    FontSize="25"  Content="IpAddresOfEquipment" HorizontalAlignment="Right" VerticalAlignment="Bottom" Foreground="Red" Grid.RowSpan="2" />
+        <ComboBox Name="TechnicalGroup" Visibility="Hidden"   FontSize="25"   HorizontalAlignment="Right" VerticalAlignment="Bottom" Foreground="Red" Height="32" Width="{Binding ActualWidth, ElementName=Container}" Grid.RowSpan="2"></ComboBox>
+
+        <Button  x:Name="upPriority" Content="+" HorizontalAlignment="Right" VerticalAlignment="Top" Height="30" Width="30"   />
+        <Button x:Name="downPriority" Content="-" HorizontalAlignment="Right" VerticalAlignment="Top" Height="30" Width="30" Margin="0,-3,70,0" />
+        <Label x:Name="priority" HorizontalContentAlignment="Center" HorizontalAlignment="Right" VerticalAlignment="Top"  Foreground="Red" Height="30" Width="30"  Margin="0,-2,35,0"   />
+
+
+    </Grid>
+
+</UserControl>

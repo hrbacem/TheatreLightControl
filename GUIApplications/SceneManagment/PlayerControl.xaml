@@ -1,0 +1,17 @@
+﻿<UserControl x:Class="SceneManagment.PlayerControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:SceneManagment"
+             mc:Ignorable="d" d:DesignWidth="800" Height="200"
+             x:Name="container">
+    <Grid Margin="3,3,0,3" Background="Gray">
+        <Label x:Name ="Name" Content="Label" FontSize="45" HorizontalAlignment="Left" VerticalAlignment="Top" Height="80" Width="350"/>
+        <ProgressBar x:Name ="Progress" HorizontalAlignment="Stretch" Height="70" VerticalAlignment="Top"  Margin="355,10,10,10" Value="50"/>
+        <Button x:Name ="start" Content="START" HorizontalAlignment="Left" VerticalAlignment="Bottom" Width="100" Margin="10,10,10,10" Height="100"/>
+        <Button  x:Name ="stop" Content="STOP" HorizontalAlignment="Left" VerticalAlignment="Bottom" Width="100" Margin="115,1,10,10" Height="100"/>
+        <Button x:Name ="reset" Content="RESTART" HorizontalAlignment="Left" VerticalAlignment="Bottom" Width="100" Margin="220,10,10,10" Height="100"/>
+        <ComboBox x:Name ="box"  Text="MEMBERS" FontSize="45" IsEditable="True" Width="auto" VerticalAlignment="Bottom" HorizontalAlignment="Stretch" Margin="330,10,10,10" Height="100"/>
+    </Grid>
+</UserControl>

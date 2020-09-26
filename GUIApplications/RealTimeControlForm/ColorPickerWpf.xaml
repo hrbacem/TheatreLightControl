@@ -1,0 +1,17 @@
+﻿<UserControl x:Class="RealTimeControl.ColorPickerWpf"
+            
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:RealTimeControl"
+             xmlns:colorPickerWpf="clr-namespace:ColorPickerWPF;assembly=ColorPickerWPF" 
+             mc:Ignorable="d" 
+             d:DesignHeight="380" d:DesignWidth="500" x:Name="Grid" >
+    <Canvas Background="Transparent" x:Name="Container" Height="380" Width="500">
+        <colorPickerWpf:ColorPickerControl  x:Name="ColorPicker" MouseMove="ColorPicker_MouseMove" TouchDown="ColorPicker_TouchDown" TouchMove="ColorPicker_TouchMove" TouchUp="ColorPicker_TouchUp" Width="{Binding ActualWidth, ElementName=Grid}" Height="{Binding ActualHeight, ElementName=Grid}" VerticalAlignment="Top" MouseDown="ColorPicker_MouseDown" MouseUp="ColorPicker_MouseUp"  RenderTransformOrigin="0.5,0.5" >
+
+        </colorPickerWpf:ColorPickerControl>
+            
+    </Canvas>
+</UserControl>

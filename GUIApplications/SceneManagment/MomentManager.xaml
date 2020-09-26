@@ -1,0 +1,36 @@
+﻿<UserControl
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:SceneManagment"
+             xmlns:xctk="http://schemas.xceed.com/wpf/xaml/toolkit"
+             xmlns:RealTimeControl="clr-namespace:RealTimeControl;assembly=RealTimeControl" x:Class="SceneManagment.MomentManager"
+             mc:Ignorable="d" 
+             d:DesignHeight="500" Width="300">
+    <Grid Background="Red" >
+
+        <Button Name="DeleteB" Content="Delete" FontSize="25" VerticalAlignment="Bottom" HorizontalAlignment="Center"  Width="90" Click="DeleteB_Click" />
+        <Button Name="RightB" Content="Right" FontSize="25" VerticalAlignment="Bottom" HorizontalAlignment="Stretch" Margin="200,0,0,0" Click="RightB_Click" />
+        <Button Name="LeftB" Content="Left" FontSize="25" VerticalAlignment="Bottom"   HorizontalAlignment="Stretch" Margin="0,0,200,0" Click="LeftB_Click"  />
+        <ComboBox Name="Function"  Height="50" VerticalAlignment="Bottom" HorizontalAlignment="Stretch"  Margin="155,0,0,42"  />
+        <xctk:ULongUpDown
+            Name="Time"  ValueChanged="Time_ValueChanged" IsVisibleChanged="Time_IsVisibleChanged"
+                          Increment="100" HorizontalAlignment="Stretch" VerticalAlignment="Bottom" Height="50" Margin="0,0,155,42"
+            ></xctk:ULongUpDown>
+            
+        
+        <RealTimeControl:WideSlider x:Name="ValueControl" IsManipulationEnabled="True" Width="782" Margin="0,0,0,100" HorizontalAlignment="Center" VerticalAlignment="Stretch" RenderTransformOrigin="0.5,0.5">
+            <RealTimeControl:WideSlider.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform ScaleY="0.8"/>
+                    <SkewTransform/>
+                    <RotateTransform/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </RealTimeControl:WideSlider.RenderTransform>
+
+        </RealTimeControl:WideSlider>
+
+    </Grid>
+</UserControl>

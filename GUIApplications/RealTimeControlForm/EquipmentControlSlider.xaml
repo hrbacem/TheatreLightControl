@@ -1,0 +1,17 @@
+﻿<UserControl x:Class="RealTimeControl.EquipmentControlSlider"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:RealTimeControl"
+             mc:Ignorable="d" Height="500" Width="200">
+    <Grid Name="MaintContainer" SizeChanged="MaintContainer_SizeChanged" >
+
+        
+
+        <local:PositionControl x:Name="Position" Width="{Binding ActualWidth, ElementName=MaintContainer}" HorizontalAlignment="Center"  VerticalAlignment="Bottom" Height="55"  />
+        <local:HeaderControl x:Name="Header" HorizontalAlignment="Center"   VerticalAlignment="Top"  Height="75"  Width="{Binding ActualWidth, ElementName=MaintContainer}"/>
+       <local:WideSlider x:Name="MainControl" IsManipulationEnabled="True" Width="{Binding ActualWidth, ElementName=MaintContainer}" Margin="0,80,0,55" HorizontalAlignment="Center" VerticalAlignment="Stretch"/>
+         
+    </Grid>
+</UserControl>
